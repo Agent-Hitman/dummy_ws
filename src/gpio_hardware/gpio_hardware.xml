@@ -1,0 +1,5 @@
+<library path="libgpio_hardware">
+  <class name="gpio_hardware/GpioHardware"
+         type="GpioHardware"
+         base_class_type="hardware_interface::SystemInterface"/>
+</library>

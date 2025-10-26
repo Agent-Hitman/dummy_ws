@@ -1,0 +1,4 @@
+Invoking command in '/home/tom/ros2_ws/build/gpio_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/tom/ros2_ws/src/gpio_hardware -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tom/ros2_ws/install/gpio_hardware
+Invoked command in '/home/tom/ros2_ws/build/gpio_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/tom/ros2_ws/src/gpio_hardware -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tom/ros2_ws/install/gpio_hardware
+Invoking command in '/home/tom/ros2_ws/build/gpio_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tom/ros2_ws/build/gpio_hardware -- -j12 -l12
+Invoked command in '/home/tom/ros2_ws/build/gpio_hardware' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tom/ros2_ws/build/gpio_hardware -- -j12 -l12

@@ -1,0 +1,20 @@
+twist_mux:
+  ros__parameters:
+    topics:
+      # This is for autonomous navigation.
+      # We changed its topic from 'cmd_vel' to 'cmd_vel_nav'
+      # so it STOPS conflicting with our keyboard. This will stop the spin.
+      navigation:
+        topic   : cmd_vel_nav
+        timeout : 0.5
+        priority: 10
+
+      # This is the ONLY input we want to use.
+      # It listens to the keyboard's default topic '/cmd_vel'.
+      # It has the highest priority (100).
+      keyboard:
+        topic   : cmd_vel
+        timeout : 0.5
+        priority: 100
+
+    # We have removed 'tracker' and 'joystick' to prevent any conflicts.

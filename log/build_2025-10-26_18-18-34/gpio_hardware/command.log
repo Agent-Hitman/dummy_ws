@@ -1,0 +1,2 @@
+Invoking command in '/home/tom/ros2_ws/build/gpio_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tom/ros2_ws/build/gpio_hardware -- -j12 -l12
+Invoked command in '/home/tom/ros2_ws/build/gpio_hardware' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tom/ros2_ws/build/gpio_hardware -- -j12 -l12

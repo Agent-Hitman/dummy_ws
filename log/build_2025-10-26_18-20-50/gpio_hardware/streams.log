@@ -1,0 +1,29 @@
+[0.008s] Invoking command in '/home/tom/ros2_ws/build/gpio_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tom/ros2_ws/build/gpio_hardware -- -j12 -l12
+[0.050s] [35m[1mConsolidate compiler generated dependencies of target gpio_hardware[0m
+[0.069s] [ 50%] [32mBuilding CXX object CMakeFiles/gpio_hardware.dir/src/gpio_hardware.cpp.o[0m
+[2.200s] [100%] [32m[1mLinking CXX shared library libgpio_hardware.so[0m
+[2.322s] [100%] Built target gpio_hardware
+[2.332s] Invoked command in '/home/tom/ros2_ws/build/gpio_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tom/ros2_ws/build/gpio_hardware -- -j12 -l12
+[2.333s] Invoking command in '/home/tom/ros2_ws/build/gpio_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tom/ros2_ws/build/gpio_hardware
+[2.340s] -- Install configuration: ""
+[2.340s] -- Execute custom install script
+[2.340s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware//gpio_hardware.xml
+[2.346s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/lib/libgpio_hardware.so
+[2.355s] -- Up-to-date symlink: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/gpio_hardware.xml
+[2.355s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/ament_index/resource_index/package_run_dependencies/gpio_hardware
+[2.365s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/ament_index/resource_index/parent_prefix_path/gpio_hardware
+[2.375s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/environment/ament_prefix_path.sh
+[2.382s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/environment/ament_prefix_path.dsv
+[2.389s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/environment/path.sh
+[2.400s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/environment/path.dsv
+[2.410s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/local_setup.bash
+[2.418s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/local_setup.sh
+[2.428s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/local_setup.zsh
+[2.439s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/local_setup.dsv
+[2.450s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/package.dsv
+[2.460s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/ament_index/resource_index/packages/gpio_hardware
+[2.469s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/gpio_hardware
+[2.479s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/cmake/gpio_hardwareConfig.cmake
+[2.489s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/cmake/gpio_hardwareConfig-version.cmake
+[2.498s] -- Symlinking: /home/tom/ros2_ws/install/gpio_hardware/share/gpio_hardware/package.xml
+[2.510s] Invoked command in '/home/tom/ros2_ws/build/gpio_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tom/ros2_ws/build/gpio_hardware
